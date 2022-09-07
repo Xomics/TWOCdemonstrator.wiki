@@ -4,7 +4,7 @@
 
 Metabolomics data has been extracted from Supplementary Table S1 from [Su et al., 2020][Su2020]. Metabolite names were mapped to ChEBI identifiers and omics data and features metadata files in .csv format were created.
 
-The R notebook used to execute the different preparation steps can be found in [`tools/Su_2020_prepare_metabolomics`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics). A detailed description of the generated output files is available in the [Metabolomics section of Data and metadata](Data-and-metadata.md#metabolomics)
+The R notebook used to execute the different preparation steps can be found in [`tools/Su_2020_prepare_metabolomics`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics). A detailed description of the generated output files is available in the [Metabolomics section of Data and metadata](https://github.com/Xomics/TWOCdemonstrator/wiki/Data-and-metadata#metabolomics)
 
 
 <!---References listed below-->
