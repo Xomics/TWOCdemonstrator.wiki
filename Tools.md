@@ -1,0 +1,13 @@
+# Tools
+
+## Preparation of metabolomics data and metadata
+
+Metabolomics data has been extracted from Supplementary Table S1 from [Su et al., 2020][Su2020]. Metabolite names were mapped to ChEBI identifiers and omics data and features metadata files in .csv format were created.
+
+The R notebook used to execute the different preparation steps can be found in [`tools/Su_2020_prepare_metabolomics`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics). A detailed description of the generated output files is available in the [Metabolomics section of Data and metadata](Data-and-metadata.md#metabolomics)
+
+
+<!---References listed below-->
+
+[Sansone2012]: https://doi.org/10.1038/ng.1054 "Sansone et al. 2012. Toward interoperable bioscience data. Nat Genet 44: 121–126"
+[Su2020]: https://doi.org/10.1016/j.cell.2020.10.037 "Su et al. 2020. Multi-Omics Resolves a Sharp Disease-State Shift between Mild and Moderate COVID-19, Cell 183 (6): 1479-1495.e20"
