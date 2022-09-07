@@ -32,7 +32,7 @@ data/Su_2020_FAIR/
 
 ## ISA metadata
 
-The experimental data, as described in [Su et al. 2020][Su2020] is captured in the Investigation/Study/Assay (ISA) metadata framework ([Sansone et al. 2012][Sansone2012]). A Jupyter Notebook that was used to create these ISA files can be found in <!---TODO: Casper, add link-->. More information on the ISA framework can be found on the [isatools website](https://isa-tools.org/).
+The experimental data, as described in [Su et al. 2020][Su2020] is captured in the Investigation/Study/Assay (ISA) metadata framework ([Sansone et al. 2012][Sansone2012]). A Jupyter Notebook that was used to create these ISA files can be found in [`tools/Su_2020_prepare_ISA_metadata`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_ISA_metadata). More information on the ISA framework can be found on the [ISAtools website](https://isa-tools.org/).
 
 ## Omics data and metadata
 

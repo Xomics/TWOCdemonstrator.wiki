@@ -1,10 +1,12 @@
 # Tools
 
+<!---TODO: Casper, describe creation of ISA metadata-->
+
 ## Preparation of metabolomics data and metadata
 
 Metabolomics data has been extracted from Supplementary Table S1 from [Su et al., 2020][Su2020]. Metabolite names were mapped to ChEBI identifiers and omics data and features metadata files in .csv format were created.
 
-The R notebook used to execute the different preparation steps can be found in [`tools/Su_2020_prepare_metabolomics`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics). A detailed description of the generated output files is available in the [Metabolomics section of Data and metadata](https://github.com/Xomics/TWOCdemonstrator/wiki/Data-and-metadata#metabolomics)
+The R notebook used to execute the different preparation steps can be found in [`tools/Su_2020_prepare_metabolomics`](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics). It contains descriptions of each preparation step. A rendered .html is [also available](https://github.com/Xomics/TWOCdemonstrator/blob/main/tools/Su_2020_prepare_metabolomics/convert_data_metadata_chebi.html). A detailed description of the generated output files is available in the [Metabolomics section of Data and metadata](https://github.com/Xomics/TWOCdemonstrator/wiki/Data-and-metadata#metabolomics). Additional information on setting up the R environment is available in the [README file](https://github.com/Xomics/TWOCdemonstrator/tree/main/tools/Su_2020_prepare_metabolomics).
 
 
 <!---References listed below-->
