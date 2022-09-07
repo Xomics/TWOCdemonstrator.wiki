@@ -4,7 +4,7 @@ In this demonstrator we make use of the data set published in [Su et al. 2020][S
 
 <!---TODO: Tom, add section briefly summarizing the Su study-->
 
-The omics and phenotype data from [Su et al. 2020][Su2020] was prepared for upload to a FAIR Data Cube. Metadata has been added to describe the different data types. See the [Tools wiki page](Tools.md) for detailed information. The prepared data and metadata is stored at [`data/Su_2020_FAIR`](https://github.com/Xomics/TWOCdemonstrator/tree/main/data/Su_2020_FAIR). The individual files are described in sections below.
+The omics and phenotype data from [Su et al. 2020][Su2020] was prepared for upload to a FAIR Data Cube. Metadata has been added to describe the different data types. See the [Tools wiki page](https://github.com/Xomics/TWOCdemonstrator/wiki/Tools) for detailed information. The prepared data and metadata is stored at [`data/Su_2020_FAIR`](https://github.com/Xomics/TWOCdemonstrator/tree/main/data/Su_2020_FAIR). The individual files are described in sections below.
 
 ```
 data/Su_2020_FAIR/
