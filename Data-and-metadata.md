@@ -26,8 +26,11 @@ data/Su_2020_FAIR/
 │   ├───transcriptomics_Su_2020_feature-data.csv
 │   └───transcriptomics_Su_2020_feature-metadata.csv
 │
-└───phenotypes/
-    └───
+├───phenotypes/
+│   ├───individualIDs-vs-sampleIDs.ttl
+│   ├───individualIDs-vs-sex.ttl
+│   ├───individualIDs-vs-age.ttl
+│   └───individualIDs-vs-phenotypic_features.ttl
 ```
 
 ## ISA metadata
@@ -107,7 +110,8 @@ Proteomics data has been extracted from Supplementary Table S1 from [Su et al., 
 | eukaryotic translation initiation factor 4E binding protein 1 | 4EBP1_HUMAN | https://www.uniprot.org/uniprotkb/ | UniProtKB/Swiss-Prot Release 2022_03 |
 | adenosine deaminase                                           | ADA_HUMAN   | https://www.uniprot.org/uniprotkb/ | UniProtKB/Swiss-Prot Release 2022_03 |
 
-<!---## Phenotype data-->
+## Phenotype data
+
 
 <!---TODO: Junda, insert description of Phenopackets-->
 
