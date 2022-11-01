@@ -1,4 +1,4 @@
-# Welcome to the _Radboudumc <> X-omics_ TWOC demonstrator Wiki !
+**Welcome to the _Radboudumc <> X-omics_ TWOC demonstrator Wiki !**
 
 ## Rationale
 
