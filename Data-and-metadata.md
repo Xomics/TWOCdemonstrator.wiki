@@ -112,7 +112,7 @@ Proteomics data has been extracted from Supplementary Table S1 from [Su et al., 
 
 ## Phenotype data
 
-
+The phenotypic data were provided by the orignal author [Su et al. 2020][Su2020]. We have capture the data using the Phenopackets framework https://github.com/phenopackets. The phenopackets framework included a well-designed schema using ontology terms to catalogrize and connect different types of phenotypic data. Then the phenopackets schema were (partially) transfromed into a RDF schema by LUMC https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema. 
 <!---TODO: Junda, insert description of Phenopackets-->
 
 
