@@ -112,7 +112,7 @@ Proteomics data has been extracted from Supplementary Table S1 from [Su et al., 
 
 ## Phenotype data
 
-The phenotypic data were provided by the orignal author [Su et al. 2020][Su2020]. We have capture the data using the Phenopackets framework https://github.com/phenopackets. The phenopackets framework included a well-designed schema using ontology terms to catalogrize and connect different types of phenotypic data. Then the phenopackets schema were (partially) transfromed into a RDF schema by LUMC https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema. 
+The phenotypic data were provided by the orignal author [Su et al. 2020][Su2020]. We have capture the data using the Phenopackets framework (https://github.com/phenopackets). The phenopackets framework includes a comprehesive data structure using ontology terms to catalogrize and connect different types of phenotypic data. The phenopackets data structrue were previously (partially) transfromed into a RDF schema by LUMC (https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema). Based on the RDF-schema from LUMC, we wrote yarraml template files to convert the phenotypic data into RDF turtle format and stored in Fair data point. This process made use of cde-in-box infrustrature(https://github.com/ejp-rd-vp/cde-in-box), which were developed by teams who work the EJP-RD project (https://www.ejprarediseases.org/).
 <!---TODO: Junda, insert description of Phenopackets-->
 
 
