@@ -21,3 +21,17 @@ The _Radboudumc <> X-omics_ FDP itself is currently fully operational and can be
 ### Su et al., 2020, Cell, COVID-19 multi-omics study
 
 This referenced work by [Su _et al._, 2020, Cell,](https://doi.org/10.1016%2Fj.cell.2020.10.037) presents an integrated analysis of the clinical measurements, immune cells, and plasma multi-omics of 139 COVID-19 patients representing all levels of disease severity, from serial blood draws collected during the first week of infection following diagnosis. 
+
+### Example queries on the TWOC FDP
+
+As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries :
+
+* `How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?`
+* `What is the distribution in hospitalization status for these COVID-19 patients ?`
+* `What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?`
+* `For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?`
+* `What type of biological samples are these measurements derived from ?`
+`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
+* `Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?`
+`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
+* `What is the range, mean and median value of IL6, CRP or ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?`
