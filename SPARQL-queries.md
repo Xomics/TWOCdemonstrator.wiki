@@ -1,4 +1,4 @@
-# Example queries on the TWOC FDP
+# Example queries on the TWOC FDP (SPARQL)
 
 As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries.
 
