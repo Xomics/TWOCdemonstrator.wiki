@@ -32,7 +32,7 @@ Please see below for this list of human readable queries, and this link to [the 
 * `What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?`
 * `For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?`
 * `What type of biological samples are these measurements derived from ?`
-`( _e.g. systemic, from blood; or local, from a nasal wash, etc._ )`
+_`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`_
 * `Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?`
-`( _e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc._ )`
+_`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`_
 * `What is the range, mean and median value of IL6, CRP or ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?`
