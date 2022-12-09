@@ -37,11 +37,9 @@
 
 2. What is the distribution in hospitalization status for these COVID-19 patients ?
 
-
 ***
 
 3. What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?
-
 
 ***
 
@@ -83,18 +81,15 @@
 
 > The result of the query : Number_of_Covid19_Diagnosed_ICU_admitted = 92
 
-
 ***
 
 5. What type of biological samples are these measurements derived from ?
 `( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
 
-
 ***
 
 6. Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?
 `( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
-
 
 ***
 
@@ -120,7 +115,6 @@
 
 > `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
 
-
 > `SELECT  (min(?crp) as ?min)`
 
 > `(max(?crp) as ?max)`
@@ -128,21 +122,17 @@
 > `WHERE { `
 
 >   `?s ncit:NCIT_C64548 ?crp .`
->   
+
 >   `?s ncit:NCIT_C166244 ?o .`
->   
+ 
 >   `?s ncit:NCIT_C178899 ?whoscore .`
 
-> `#filter regex(?o, "ICU") `
->   
 > `}`
 
-
 ***
- 
+
 8. What is the range, mean and median value of IL6 for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
 
-
 > `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
 > `prefix ex: <http://example.com/>`
@@ -182,7 +172,6 @@
 > `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
 
 > `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
-
 
 > `SELECT (MIN(?IL6) AS ?min) `
 
@@ -196,11 +185,7 @@
 
 >   `?s ncit:NCIT_C178899 ?whoscore .`
 
-> `#filter regex(?o, "icu") `
-
 >   `}`
-
-> `#group by (?whoscore)`
 
 ***
 
@@ -226,11 +211,9 @@
 
 > `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
 
-
 > `SELECT (MIN(?ferritin) AS ?min) `
 
 > `(MAX(?ferritin) AS ?max) `
-
 
 > `WHERE { `
 
@@ -240,11 +223,6 @@
 
 >   `?s ncit:NCIT_C178899 ?whoscore .`
 
-> `#filter regex(?o, "ICU") `
-
 >   `}`
-
-> `#group by (?whoscore)`
- 
 
 ***
