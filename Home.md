@@ -25,7 +25,7 @@ This referenced work by [Su _et al._, 2020, Cell,](https://doi.org/10.1016%2Fj.c
 ### Example queries on the TWOC FDP
 
 As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries. 
-Please see below for this list of human readable queries, and their links to the translated SPARQL queries.
+Please see below for this list of human readable queries, and this link to [the translated SPARQL](https://github.com/Xomics/TWOCdemonstrator/wiki/SPARQL-queries) queries.
 
 * `How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?`
 * `What is the distribution in hospitalization status for these COVID-19 patients ?`
