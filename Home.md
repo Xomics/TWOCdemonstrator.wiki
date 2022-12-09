@@ -22,7 +22,7 @@ The _Radboudumc <> X-omics_ FDP itself is currently fully operational and can be
 
 This referenced work by [Su _et al._, 2020, Cell,](https://doi.org/10.1016%2Fj.cell.2020.10.037) presents an integrated analysis of the clinical measurements, immune cells, and plasma multi-omics of 139 COVID-19 patients representing all levels of disease severity, from serial blood draws collected during the first week of infection following diagnosis. 
 
-### Example queries on the TWOC FDP
+### Example queries on the TWOC FDP (human readable)
 
 As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries. 
 Please see below for this list of human readable queries, and this link to [the translated SPARQL](https://github.com/Xomics/TWOCdemonstrator/wiki/SPARQL-queries) queries.
