@@ -1,6 +1,7 @@
 # Tools
 
 <!---TODO: Casper, describe creation of ISA metadata-->
+## Preparation of ISA metadata and conversion to rdf-turtle format
 
 ## Preparation of metabolomics data and metadata
 
