@@ -36,3 +36,51 @@ _`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`_
 * `Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?`
 _`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`_
 * `What is the range, mean and median value of IL6, CRP or ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?`
+
+* `retrieve Study Identifier where COVID is mentioned, for example in title/description`
+
+`select ?studyID ?occurrence where { `
+
+    `?s ns1:schema.orgsameAs ?studyID . `
+
+    `?s ?p ?occurrence . `
+
+        `filter (regex(?occurrence, "COVID")) #identify the occurrence of "COVID" `
+    `} limit 100  `
+
+* `query Subject id/individual id/patients that have COVID-19 status information (COVID-19-YES/NO) `
+
+`select ?Individual ?yes where {  `
+
+               `?Individual <http://edamontology.org/data_1188>  "https://doi.org/10.1016/j.cell.2020.10.037" . `
+
+    `?Individual  <http://purl.obolibrary.org/obo/MONDO_0100096> ?yes.  #COVID-19 status (YES/NO) `
+
+    `?Individual <http://purl.obolibrary.org/obo/NCIT_C53511> ?yes #ICU status information  `
+
+`} limit 100 `
+
+* `query Sample id based on individual id'
+
+`select ?sampleID where {  `
+
+  `?sampleID <http://semanticscience.org/resource/SIO_001403> "http://example.com/INCOV002"  `
+
+`} limit 100 `
+
+
+* `based on sample ID, to find the link to the transcriptomics (metabolomic) feature data file`
+
+`select distinct ?sample_id_name ?assay ?target_data_file_id  ?filelink where {  `
+
+    `?data_file_id ?p  ?sample_id_name . `
+
+    `filter (regex(str(?sample_id_name), "INCOV002-BL")) `
+
+    `?assay wdt:P527 ?data_file_id.  `
+
+    `?assay wdt:P527 ?target_data_file_id.  `
+
+    `?target_data_file_id wdt:P527 ?filelink . `
+
+    `} `
