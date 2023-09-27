@@ -5,37 +5,19 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 ***
 1. How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?
 
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
+> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
 
-> `prefix ex: <http://example.com/>`
-
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
-
-> `prefix edam: <http://edamontology.org/>`
-
-> `prefix sio: <http://semanticscience.org/resource/>`
-
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
-
-> `prefix  ncit: <http://purl.obolibrary.org/obo/>`
-
-> `prefix  mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
-
-> `prefix  gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
-
-> `prefix  exo: <http://purl.obolibrary.org/obo/exo.owl/>`
-
-> `select (count(?o) as ?Number_of_Covid19_Diagnosed)`
+> `select ( count(?covid) as ?number_of_COVID19_cases )`
 
 > `where {`
 
-> `?s mondo:C173069 ?o .`
+> `?s mondo:C173069 ?covid .`
 
->   `FILTER (?o = true)`
+> `FILTER (?covid = true)`
 
 > `}`
 
-> The result of the query : Number_of_Covid19_Diagnosed = 241
+> The result of the query : number_of_COVID19_cases = 241
 
 ***
 
