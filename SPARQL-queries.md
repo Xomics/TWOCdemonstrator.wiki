@@ -23,6 +23,22 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 
 2. What is the distribution in hospitalization status for these COVID-19 patients ?
 
+> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
+
+> `prefix ncit: <http://purl.obolibrary.org/obo/>`
+
+> `select ?covid ?status`
+
+> `where {`
+
+> `?s mondo:C173069 ?covid .`
+
+> `?s ncit:NCIT_C166244 ?status .`
+
+> `FILTER (?covid = true)`
+
+> `}`
+
 ***
 
 3. What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?
