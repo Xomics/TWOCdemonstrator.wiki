@@ -43,6 +43,26 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 
 3. What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?
 
+> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
+
+> `prefix ncit: <http://purl.obolibrary.org/obo/>`
+
+> `select ?covid ?status (?whoscore as ?WHO_score) (?cci as ?Charlson_Comorbidity_Index)`
+
+> `where {`
+
+> `?s ncit:NCIT_C41189 ?subj .`
+
+> `?s mondo:C173069 ?covid .`
+
+> `?s ncit:NCIT_C166244 ?status .`
+
+> `{ ?s ncit:NCIT_C178899 ?whoscore } UNION { ?s ncit:NCIT_C176422 ?cci } .`
+
+> `FILTER (?covid = true)`
+
+> `}`
+
 ***
 
 4. For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?
