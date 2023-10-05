@@ -65,11 +65,15 @@ The result of the query :
 
 > `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
-> `select ?covid ?status (?whoscore as ?WHO_score) (?cci as ?Charlson_Comorbidity_Index)`
+> `select`
+
+> `?status`
+
+> `(count(?s) as ?counts_WHO) (?whoscore as ?WHO_score)`
+
+> `(count(?s) as ?counts_CCI) (?cci as ?Charlson_Comorbidity_Index)`
 
 > `where {`
-
-> `?s ncit:NCIT_C41189 ?subj .`
 
 > `?s mondo:C173069 ?covid .`
 
@@ -80,6 +84,8 @@ The result of the query :
 > `FILTER (?covid = true)`
 
 > `}`
+
+> `GROUP BY ?status ?whoscore ?cci`
 
 ***
 
@@ -97,13 +103,13 @@ The result of the query :
 
 > `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
 
-> `prefix  ncit: <http://purl.obolibrary.org/obo/>`
+> `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
-> `prefix  mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
+> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
 
-> `prefix  gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
+> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
 
-> `prefix  exo: <http://purl.obolibrary.org/obo/exo.owl/>`
+> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
 
 > `select (count(?s) as ?Number_of_Covid19_Diagnosed_ICU_admitted)`
 
@@ -113,9 +119,9 @@ The result of the query :
 
 > `?s ncit:NCIT_C53511 ?icu .`
 
->   `FILTER (?covid = true)`
+> `FILTER (?covid = true)`
 
->   `FILTER (?icu = true)`
+> `FILTER (?icu = true)`
 
 > `}`
 
@@ -161,11 +167,11 @@ The result of the query :
 
 > `WHERE { `
 
->   `?s ncit:NCIT_C64548 ?crp .`
+> `?s ncit:NCIT_C64548 ?crp .`
 
->   `?s ncit:NCIT_C166244 ?o .`
+> `?s ncit:NCIT_C166244 ?o .`
  
->   `?s ncit:NCIT_C178899 ?whoscore .`
+> `?s ncit:NCIT_C178899 ?whoscore .`
 
 > `}`
 
@@ -219,13 +225,13 @@ The result of the query :
 
 > `WHERE { `
 
->   `?s ncit:NCIT_C74834 ?IL6 .`
+> `?s ncit:NCIT_C74834 ?IL6 .`
 
->   `?s ncit:NCIT_C166244 ?o .`
+> `?s ncit:NCIT_C166244 ?o .`
 
->   `?s ncit:NCIT_C178899 ?whoscore .`
+> `?s ncit:NCIT_C178899 ?whoscore .`
 
->   `}`
+> `}`
 
 ***
 
@@ -251,18 +257,18 @@ The result of the query :
 
 > `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
 
-> `SELECT (MIN(?ferritin) AS ?min) `
+> `SELECT (MIN(?ferritin) AS ?min)`
 
-> `(MAX(?ferritin) AS ?max) `
+> `(MAX(?ferritin) AS ?max)`
 
-> `WHERE { `
+> `WHERE {`
 
->   `?s ncit:NCIT_C74737 ?ferritin .`
+> `?s ncit:NCIT_C74737 ?ferritin .`
 
->   `?s ncit:NCIT_C166244 ?o .`
+> `?s ncit:NCIT_C166244 ?o .`
 
->   `?s ncit:NCIT_C178899 ?whoscore .`
+> `?s ncit:NCIT_C178899 ?whoscore .`
 
->   `}`
+> `}`
 
 ***
