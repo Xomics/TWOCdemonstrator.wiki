@@ -289,10 +289,14 @@ The result of the query :
 
 ***
 
+Depending on availability of data, one could also think about questions like :
+
 6. What type of biological samples are these measurements derived from ?<br>
 `( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
 
 ***
+
+.. or to query other molecular features in other omics layers such as :
 
 7. Which omics datasets contain (targeted) measurements about IL-6, CRP or ferritin ?<br>
 `( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
