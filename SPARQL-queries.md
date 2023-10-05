@@ -3,6 +3,7 @@
 As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries.
 
 ***
+
 1. How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?
 
 > `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
@@ -86,6 +87,49 @@ The result of the query :
 > `}`
 
 > `GROUP BY ?status ?whoscore ?cci`
+
+The result of the query :
+
+<html> <body>
+<!--StartFragment-->
+
+> status   | counts_WHO | WHO_score | counts_CCI | Charlson_Comorbidity_Index
+> --       |--          |--         |--          |--
+> Home     | 8          | 1         | 8          |  
+> Home     | 37         | 2         | 37         |  
+> Hospital | 3          | 2         | 3          |  
+> Hospital | 20         | 3         | 20         |  
+> Hospital | 28         | 4         | 28         |  
+> Hospital | 2          | 5         | 2          |  
+> Hospital | 1          | 7         | 1          |  
+> Hospital | 8          |           | 8          | 0
+> Hospital | 9          |           | 9          | 1
+> Hospital | 8          |           | 8          | 2
+> Hospital | 3          |           | 3          | 3
+> Hospital | 7          |           | 7          | 4
+> Hospital | 4          |           | 4          | 5
+> Hospital | 5          |           | 5          | 6
+> Hospital | 4          |           | 4          | 7
+> Hospital | 2          |           | 2          | 8
+> ICU      | 2          | 3         | 2          |  
+> ICU      | 13         | 4         | 13         |  
+> ICU      | 11         | 5         | 11         |  
+> ICU      | 6          | 6         | 6          |  
+> ICU      | 9          | 7         | 9          |  
+> ICU      | 1          | 8         | 1          |  
+> ICU      | 1          |           | 1          | 0
+> ICU      | 10         |           | 10         | 1
+> ICU      | 12         |           | 12         | 2
+> ICU      | 10         |           | 10         | 3
+> ICU      | 4          |           | 4          | 4
+> ICU      | 3          |           | 3          | 5
+> ICU      | 1          |           | 1          | 6
+> ICU      | 6          |           | 6          | 7
+> ICU      | 2          |           | 2          | 9
+> ICU      | 1          |           | 1          | 11
+
+<!--EndFragment-->
+</body> </html>
 
 ***
 
