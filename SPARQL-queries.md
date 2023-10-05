@@ -148,29 +148,33 @@ The result of the query :
 
 ***
 
-4. For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?
+4. For how many patients in the dataset who are diagnosed with COVID-19 do we have (omics) data available with IL-6 measurements ?
 
 > `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
 > `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
 
-> `select (count(?s) as ?Number_of_Covid19_Diagnosed_ICU_admitted)`
+> `select ( count(?subj) as ?number_of_samples_with_IL6 )`
 
 > `where {`
 
-> `?s mondo:C173069 ?covid .`
+> `?s ncit:NCIT_C41189 ?subj .`
+
+> `?s ncit:NCIT_C173069 ?covid .`
 
 > `?s ncit:NCIT_C53511 ?icu .`
 
-> `FILTER (?covid = true)`
+> `?s ncit:NCIT_C74834 ?il6 .`
 
-> `FILTER (?icu = true)`
+> `FILTER( ?covid = "YES" )`
+
+> `FILTER( lcase(?il6) != "nan" && "none" )`
 
 > `}`
 
 The result of the query : 
 
-Number_of_Covid19_Diagnosed_ICU_admitted = 92
+> number_of_samples_with_IL6 = 127
 
 ***
 
