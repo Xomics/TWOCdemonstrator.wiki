@@ -198,45 +198,7 @@ The result of the query :
 
 ***
 
-7. What is the range, mean and median value of CRP for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
-
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-
-> `prefix ex: <http://example.com/>`
-
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
-
-> `prefix edam: <http://edamontology.org/>`
-
-> `prefix sio: <http://semanticscience.org/resource/>`
-
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
-
-> `prefix ncit: <http://purl.obolibrary.org/obo/>`
-
-> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
-
-> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
-
-> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
-
-> `SELECT  (min(?crp) as ?min)`
-
-> `(max(?crp) as ?max)`
-
-> `WHERE { `
-
-> `?s ncit:NCIT_C64548 ?crp .`
-
-> `?s ncit:NCIT_C166244 ?o .`
- 
-> `?s ncit:NCIT_C178899 ?whoscore .`
-
-> `}`
-
-***
-
-8. What is the range, mean and median value of IL6 for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
+7. What is the range, mean and median value of IL6 for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
 
 > `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
 
@@ -285,44 +247,6 @@ The result of the query :
 > `WHERE { `
 
 > `?s ncit:NCIT_C74834 ?IL6 .`
-
-> `?s ncit:NCIT_C166244 ?o .`
-
-> `?s ncit:NCIT_C178899 ?whoscore .`
-
-> `}`
-
-***
-
-9. What is the range, mean and median value of ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
-
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-
-> `prefix ex: <http://example.com/>`
-
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
-
-> `prefix edam: <http://edamontology.org/>`
-
-> `prefix sio: <http://semanticscience.org/resource/>`
-
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
-
-> `prefix ncit: <http://purl.obolibrary.org/obo/>`
-
-> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
-
-> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
-
-> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
-
-> `SELECT (MIN(?ferritin) AS ?min)`
-
-> `(MAX(?ferritin) AS ?max)`
-
-> `WHERE {`
-
-> `?s ncit:NCIT_C74737 ?ferritin .`
 
 > `?s ncit:NCIT_C166244 ?o .`
 
