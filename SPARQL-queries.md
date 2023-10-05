@@ -162,8 +162,6 @@ The result of the query :
 
 > `?s ncit:NCIT_C173069 ?covid .`
 
-> `?s ncit:NCIT_C53511 ?icu .`
-
 > `?s ncit:NCIT_C74834 ?il6 .`
 
 > `FILTER( ?covid = "YES" )`
