@@ -17,7 +17,9 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 
 > `}`
 
-> The result of the query : number_of_COVID19_cases = 241
+The result of the query : 
+
+> number_of_COVID19_cases = 241
 
 ***
 
@@ -40,6 +42,20 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 > `}`
 
 > `GROUP BY ?status`
+
+The result of the query :
+
+<html> <body>
+<!--StartFragment-->
+
+> count | status
+>    -- | --
+>   104 | Hospital
+>    92 | ICU
+>    45 | Home
+
+<!--EndFragment-->
+</body> </html>
 
 ***
 
