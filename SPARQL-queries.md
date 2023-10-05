@@ -27,7 +27,7 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 
 > `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
-> `select ?covid ?status`
+> `select (count(?s) as ?count) ?status`
 
 > `where {`
 
@@ -38,6 +38,8 @@ As one goal of this project is to demonstrate (federated) SPARQL queries on the 
 > `FILTER (?covid = true)`
 
 > `}`
+
+> `GROUP BY ?status`
 
 ***
 
