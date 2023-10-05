@@ -190,58 +190,114 @@ The result of the query :
 
 7. What is the range, mean and median value of IL6 for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
 
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
+>`prefix ncit: <http://purl.obolibrary.org/obo/>`
 
-> `prefix ex: <http://example.com/>`
+>`select * `
 
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
+>`where { `
 
-> `prefix edam: <http://edamontology.org/>`
+>`{ select # MILD SAMPLES WHO SCORE 1-3`
 
-> `prefix sio: <http://semanticscience.org/resource/>`
+>`(min(xsd:float(?il6)) as ?MILD_min)`
 
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
+>`(max(xsd:float(?il6)) as ?MILD_max)`
 
-> `prefix ncit: <http://purl.obolibrary.org/obo/>`
+>`(avg(xsd:float(?il6)) as ?MILD_avg)`
 
-> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
+>`where {`
 
-> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
+>`?s ncit:NCIT_C173069 ?covid .`
 
-> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
+>`?s ncit:NCIT_C53511 ?icu .`
 
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
+>`?s ncit:NCIT_C74834 ?il6 .`
 
-> `prefix ex: <http://example.com/>`
+>`?s ncit:NCIT_C178899 ?whoscore .`
 
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
+>`FILTER( ?covid = "YES" )`
 
-> `prefix edam: <http://edamontology.org/>`
+>`FILTER( lcase(?il6) != "nan" && "none" )`
 
-> `prefix sio: <http://semanticscience.org/resource/>`
+>`FILTER( ?whoscore < "4" )`
+>`}`
+>`}`
 
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
+>`UNION`
 
-> `prefix ncit: <http://purl.obolibrary.org/obo/>`
+>`{ select # MODERATE SAMPLES WHO SCORE 4-5`
 
-> `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
+<details>
+<summary>Click to expand code ..</summary>
 
-> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
+>`(min(xsd:float(?il6)) as ?MODERATE_min)`
 
-> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
+>`(max(xsd:float(?il6)) as ?MODERATE_max)`
 
-> `SELECT (MIN(?IL6) AS ?min) `
+>`(avg(xsd:float(?il6)) as ?MODERATE_avg)`
 
-> `(MAX(?IL6) AS ?max) `
+>`where {`
 
-> `WHERE { `
+>`?s ncit:NCIT_C173069 ?covid .`
 
-> `?s ncit:NCIT_C74834 ?IL6 .`
+>`?s ncit:NCIT_C53511 ?icu .`
 
-> `?s ncit:NCIT_C166244 ?o .`
+>`?s ncit:NCIT_C74834 ?il6 .`
 
-> `?s ncit:NCIT_C178899 ?whoscore .`
+>`?s ncit:NCIT_C178899 ?whoscore .`
 
-> `}`
+>`FILTER( ?covid = "YES" )`
+
+>`FILTER( lcase(?il6) != "nan" && "none" )`
+
+>`FILTER( ?whoscore > "3" && ?whoscore < "6" )`
+>`}`
+>`}`
+
+>`UNION`
+
+>`{ select # SEVERE SAMPLES WHO SCORE 6+`
+
+>`(min(xsd:float(?il6)) as ?SEVERE_min)`
+
+>`(max(xsd:float(?il6)) as ?SEVERE_max)`
+
+>`(avg(xsd:float(?il6)) as ?SEVERE_avg)`
+
+>`where {`
+
+>`?s ncit:NCIT_C173069 ?covid .`
+
+>`?s ncit:NCIT_C53511 ?icu .`
+
+>`?s ncit:NCIT_C74834 ?il6 .`
+
+>`?s ncit:NCIT_C178899 ?whoscore .`
+
+>`FILTER( ?covid = "YES" )`
+
+>`FILTER( lcase(?il6) != "nan" && "none" )`
+
+>`FILTER( ?whoscore > "5" )`
+
+>`}`
+>`}`
+>`}`
+
+</details>
+
+The result of the query : 
+
+<html><body>
+<!--StartFragment-->
+
+> MILD_min | MILD_max | MILD_avg | MODERATE_min | MODERATE_max | MODERATE_avg | SEVERE_min | SEVERE_max | SEVERE_avg
+> --       | --       | --       | --           | --           | --           | --         | --         | --
+> -0.793   | 1.423    | -0.045   |              |              |              |            |            |
+>          |          |          | -0.309       | 2.767        | 0.709        |            |            |  
+>          |          |          |              |              |              | 0.343      | 2.091      | 1.436
+
+<!--EndFragment-->
+</body></html>
+
 
 ***
