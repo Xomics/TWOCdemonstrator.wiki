@@ -148,7 +148,7 @@ The result of the query :
 
 ***
 
-4. For how many patients in the dataset who are diagnosed with COVID-19 do we have (omics) data available with IL-6 measurements ?
+4. For how many patients in the dataset who are diagnosed with COVID-19 do we have (omics) data available with IL-6 protein measurements ?
 
 > `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
