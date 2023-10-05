@@ -90,6 +90,7 @@ The result of the query :
 
 The result of the query :
 
+
 <html> <body>
 <!--StartFragment-->
 
@@ -99,6 +100,19 @@ The result of the query :
 > Home     | 37         | 2         | 37         |  
 > Hospital | 3          | 2         | 3          |  
 > Hospital | 20         | 3         | 20         |  
+> ..       | ..         | ..        | ..         | .. 
+
+<!--EndFragment-->
+</body> </html>
+
+<details>
+<summary>Click to expand full table ..</summary>
+<html> <body>
+<!--StartFragment-->
+
+> status   | counts_WHO | WHO_score | counts_CCI | Charlson_Comorbidity_Index
+> --       |--          |--         |--          |--
+> ..       | ..         | ..        | ..         | ..
 > Hospital | 28         | 4         | 28         |  
 > Hospital | 2          | 5         | 2          |  
 > Hospital | 1          | 7         | 1          |  
@@ -130,6 +144,7 @@ The result of the query :
 
 <!--EndFragment-->
 </body> </html>
+</details>
 
 ***
 
