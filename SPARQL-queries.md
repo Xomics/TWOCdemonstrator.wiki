@@ -178,7 +178,7 @@ The result of the query :
 
 ***
 
-5. What is the range and mean value of IL-6 protein for COVID-19 patients in the dataset(s) available in the FDP, split to patient subgroups with a mild (1-3), moderate (3-4) or severe (6+) COVID-19 infection with a Disease Severity score according to the WHO ordinal scale definition ?
+5. What is the range and mean value of IL-6 protein for COVID-19 patients in the dataset(s) available in the FDP, split to patient subgroups with a mild (1-3), moderate (4-5) or severe (6+) COVID-19 infection with a Disease Severity score according to the WHO ordinal scale definition ?
 
 >`prefix ncit: <http://purl.obolibrary.org/obo/>`
 
