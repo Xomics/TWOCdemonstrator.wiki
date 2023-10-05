@@ -289,16 +289,20 @@ The result of the query :
 
 ***
 
-Depending on availability of data, one could also think about questions like :
+.. depending on availability of data, one could also think about questions like :
 
 6. What type of biological samples are these measurements derived from ?<br>
 `( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
 
 ***
 
-.. or to query other molecular features in other omics layers such as :
+.. or, to query other molecular features in other omics layers such as :
 
 7. Which omics datasets contain (targeted) measurements about IL-6, CRP or ferritin ?<br>
 `( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
 
 ***
+
+As a final demonstration, we would like to refer to the [FAIR Data Cube project](https://github.com/Xomics/FAIRDataCube/wiki),<br> 
+where [we showcase](https://github.com/Xomics/FAIRDataCube/wiki/3.2-Trusted-World-of-Corona-(TWOC)#example-query) 
+a number of other example queries as part of the TWOC demonstrator project.
