@@ -178,17 +178,7 @@ The result of the query :
 
 ***
 
-5. What type of biological samples are these measurements derived from ?
-`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
-
-***
-
-6. Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?
-`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
-
-***
-
-7. What is the range, mean and median value of IL6 for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?
+5. What is the range and mean value of IL-6 for COVID-19 patients, split to patient subgroups with a mild, moderate or severe COVID-19 infection with Disease Severity score according to the WHO ordinal scale definition ?
 
 >`prefix ncit: <http://purl.obolibrary.org/obo/>`
 
@@ -299,5 +289,14 @@ The result of the query :
 <!--EndFragment-->
 </body></html>
 
+***
+
+6. What type of biological samples are these measurements derived from ?<br>
+`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`
+
+***
+
+7. Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?<br>
+`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
 
 ***
