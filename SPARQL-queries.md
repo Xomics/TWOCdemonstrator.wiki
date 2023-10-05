@@ -150,25 +150,9 @@ The result of the query :
 
 4. For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?
 
-> `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
-
-> `prefix ex: <http://example.com/>`
-
-> `prefix obo: <http://purl.obolibrary.org/obo/>`
-
-> `prefix edam: <http://edamontology.org/>`
-
-> `prefix sio: <http://semanticscience.org/resource/>`
-
-> `prefix xsd: <http://www.w3.org/2001/XMLSchema#>`
-
 > `prefix ncit: <http://purl.obolibrary.org/obo/>`
 
 > `prefix mondo: <http://purl.obolibrary.org/obo/mondo.owl/>`
-
-> `prefix gecko: <http://purl.obolibrary.org/obo/gecko.owl/>`
-
-> `prefix exo: <http://purl.obolibrary.org/obo/exo.owl/>`
 
 > `select (count(?s) as ?Number_of_Covid19_Diagnosed_ICU_admitted)`
 
@@ -184,7 +168,9 @@ The result of the query :
 
 > `}`
 
-> The result of the query : Number_of_Covid19_Diagnosed_ICU_admitted = 92
+The result of the query : 
+
+Number_of_Covid19_Diagnosed_ICU_admitted = 92
 
 ***
 
