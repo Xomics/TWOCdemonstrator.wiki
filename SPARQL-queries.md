@@ -178,7 +178,7 @@ The result of the query :
 
 ***
 
-5. What is the range and mean value of IL-6 for COVID-19 patients, split to patient subgroups with a mild, moderate or severe COVID-19 infection with Disease Severity score according to the WHO ordinal scale definition ?
+5. What is the range and mean value of IL-6 protein for COVID-19 patients in the dataset(s) available in the FDP, split to patient subgroups with a mild (1-3), moderate (3-4) or severe (6+) COVID-19 infection with a Disease Severity score according to the WHO ordinal scale definition ?
 
 >`prefix ncit: <http://purl.obolibrary.org/obo/>`
 
@@ -296,7 +296,7 @@ The result of the query :
 
 ***
 
-7. Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?<br>
+7. Which omics datasets contain (targeted) measurements about IL-6, CRP or ferritin ?<br>
 `( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`
 
 ***
