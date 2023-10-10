@@ -43,7 +43,7 @@ _`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )
    * ` Query Sample id based on individual id `
    * ` Based on sample ID, to find the link to the transcriptomics (metabolomic) feature data file `
 
-   * ` The sparql query below could be an example to finish this example
+   * ` The sparql query below could be an example to finish this task
    
     `select ?studyID ?occurrence where { `
 
