@@ -45,7 +45,8 @@ _`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )
 
    * ` The sparql query below could be an example to finish this task
 
-    `PREFIX ns1: <http://> `
+
+    `PREFIX ns1: <http://>`
 
     `select ?studyID ?occurrence where { `
 
