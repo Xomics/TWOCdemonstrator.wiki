@@ -44,7 +44,7 @@ _`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )
    * ` Based on sample ID, to find the link to the transcriptomics (metabolomic) feature data file `
 
    * ` The sparql query below could be an example to finish this task
-   
+    `PREFIX ns1: <http://> `
     `select ?studyID ?occurrence where { `
 
     `?s ns1:schema.orgsameAs ?studyID . `
