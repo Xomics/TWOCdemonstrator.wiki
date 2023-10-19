@@ -27,17 +27,23 @@ This referenced work by [Su _et al._, 2020, Cell,](https://doi.org/10.1016%2Fj.c
 As one goal of this project is to demonstrate (federated) SPARQL queries on the TWOC FAIR data points, we have defined a number of human readable questions which are to be translated to SPARQL queries. 
 Please see below for this list of human readable queries, and this link to [the translated SPARQL](https://github.com/Xomics/TWOCdemonstrator/wiki/SPARQL-queries) queries.
 
-* `How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?`
-* `What is the distribution in hospitalization status for these COVID-19 patients ?`
-* `What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?`
-* `For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?`
-* `What type of biological samples are these measurements derived from ?`
-_`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`_
-* `Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?`
-_`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`_
-* `What is the range, mean and median value of IL6, CRP or ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?`
+1. `How many patients in the dataset(s) available in the FDP are diagnosed with COVID-19 ?`
 
-* ` A more complex example: `
+2. `What is the distribution in hospitalization status for these COVID-19 patients ?`
+
+3. `What is the distribution of the COVID-19 Disease Severity scores for these COVID-19 patients ?`
+
+4. `For how many patients in the dataset who are diagnosed with COVID-19 and who are ICU admitted do we have omics data available ?`
+
+5. `What type of biological samples are these measurements derived from ?`
+_`( e.g. systemic, from blood; or local, from a nasal wash, etc. )`_
+
+6. `Which omics datasets contain (targeted) measurements about IL6, CRP or ferritin ?`
+_`( e.g. on the level of Transcriptomics, Proteomics and/or Metabolomics, etc. )`_
+
+7. `What is the range, mean and median value of IL6, CRP or ferritin for COVID-19 patients admitted at the ICU, split to patient subgroups with a mild, moderate or severe COVID-19 infection Disease Severity score according to the WHO ordinal scale definition ?`
+
+8. ` A more complex example: `
    * ` Retrieve Study Identifier where COVID is mentioned, for example in title/description `
    * ` Query Subject id/individual id/patients that have COVID-19 status information (COVID-19-YES/NO) `
    * ` Query Sample id based on individual id `
